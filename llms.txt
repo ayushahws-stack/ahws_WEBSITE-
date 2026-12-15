@@ -1,41 +1,47 @@
 # Academic Heights World School (AHWS)
 > Premier CBSE-Affiliated Senior Secondary School (Nursery to Class XII) | Pitampura, North West Delhi
 
-Academic Heights World School (AHWS) is a leading educational institution in Pitampura, New Delhi, operating under the renowned nationwide network of Bachpan Play Schools and Academic Heights (120+ schools across India), with higher-education continuity through Rishihood University. AHWS delivers experiential, concept-first, and competency-based education strictly aligned with the National Education Policy (NEP 2020).
+Academic Heights World School (AHWS) is a leading educational institution in Pitampura, New Delhi, operating under the renowned nationwide network of Academic Heights (120+ K-12 schools) and Bachpan Play Schools (1200+ play schools across India), with higher-education continuity through Rishihood University. AHWS delivers experiential, concept-first and competency-based education aligned with the National Education Policy (NEP 2020), NCF-2023 and the NIPUN Bharat Mission.
 
 ## Institutional Profile
 - **Full Legal Name:** Academic Heights World School
-- **Affiliation:** Central Board of Secondary Education (CBSE), Affiliation Code: 2730105
+- **Affiliation:** Central Board of Secondary Education (CBSE), Affiliation No: 2730105, School Code: 85200
 - **Educational Level:** Playgroup / Nursery through Class XII (Senior Secondary: Science, Commerce, Humanities)
+- **Principal:** Ms. Rachna Anand (M.Sc., B.Ed.)
 - **Campus Address:** SD - QD Block, Near Delhi Doordarshan TV Tower, Opposite Metro Pillar No: 319, Pitampura, Delhi 110034, India
 - **Geo Coordinates:** Latitude 28.694542, Longitude 77.146475
 - **Contact Phone:** +91-8860455000 / 011-49402170
 - **Official Email:** info@ahws.edu.in
 - **Website:** https://ahws.edu.in/
-- **Live Interactive Demo:** https://ayushahws-stack.github.io/ahws_WEBSITE-/
+- **Live Site:** https://ayushahws-stack.github.io/ahws_WEBSITE-/
 
 ## Signature Pedagogical Differentiators
-1. **SPROUT Curriculum (NEP 2020 Aligned):** A proprietary 7-layer learning framework structuring education across Foundational (Nursery-Class 2), Preparatory (Classes 3-5), Middle (Classes 6-8), and Secondary (Classes 9-12) stages. Emphasizes Multiple Intelligences, inquiry-based STEM, and hands-on discovery.
-2. **AI & Robotics Innovation Lab:** Dedicated laboratory equipped with microcontrollers, sensor kits, and coding workstations where students build practical engineering projects starting in primary grades.
-3. **Smart Technology Ecosystem:** Interactive Smart Classrooms with 3D learning modules, X-Wall interactive physical gaming systems, and Speak-O-Pen smart phonetics/pronunciation pens.
-4. **Comprehensive 9-Sport Portfolio:** State-of-the-art sports facilities including Pickleball courts, outdoor Basketball arena, Cricket practice nets, Football field, Volleyball, Badminton, Tennis, Taekwondo, and competitive Chess.
-5. **In-House Counselling & Parental Coaching:** Guided by Dr. Rashmi Bajaj Singh (28+ years experience), providing individual student guidance, emotional resilience building, POCSO child protection support, and regular parent coaching workshops.
-6. **Decode Startup (Student Entrepreneurship):** A school-level startup accelerator where students formulate business plans, develop prototypes, and pitch real ideas to investors for initial seed support.
-7. **360° Mobile App & School Automation:** All-in-one parent-student portal for real-time attendance, digital report cards, teacher communication, and fee payment.
-8. **Holistic Campus Safety:** 150+ CCTV surveillance cameras, guarded access control, dedicated infirmary with first-aid care, and active CBSE-mandated POCSO, POSH, Anti-Bullying, and Tobacco Control committees.
+1. **SPROUT Curriculum (NEP 2020 Aligned):** A proprietary 7-layer learning framework (`S-Books`, `S-Speak-O-Pen`, `S-Prismart`, `S-360 App`, `SILK`, `STAR`, `STORE`) structuring education across Foundational, Preparatory, Middle and Secondary stages, with official NCERT textbooks through Classes 9–12. Emphasises Multiple Intelligences, inquiry-based STEM and hands-on discovery.
+2. **AI & Robotics Innovation Lab:** Dedicated laboratory equipped with microcontrollers, sensor kits and coding workstations where learners build practical engineering projects starting in primary grades.
+3. **Smart Technology Ecosystem:** Interactive Smart Classrooms with 3D learning modules, Edutainment Wall interactive learning spaces and Speak-O-Pen smart phonics/pronunciation tools.
+4. **Comprehensive 9-Sport Portfolio:** State-of-the-art sports facilities including Pickleball, Cricket, Football, Badminton, Tennis, Basketball, Volleyball, Taekwondo and competitive Chess.
+5. **Counselling & Parental Coaching (Well-being):** Guided by Dr. Rashmi Bajaj Singh (28+ years experience), Dr. Rekha Jha and Ms. Urvashi, providing individual learner guidance, emotional resilience building and parent enrichment workshops.
+6. **Decode Startup (Learner Entrepreneurship):** A school-level startup accelerator where learners formulate business plans, develop prototypes and pitch ideas to investors.
+7. **360°Pro Mobile App:** All-in-one parent, learner and educator mobile app featuring Teacher's E-Connect, LMS, Online Fee Payment, Virtual Classroom, Integrated E-Books, Homework Submission, Real-Time Progress & Attendance Reports, School Calendar & Updates and We Talk.
+8. **Holistic Campus Safety & Committees:** 150+ CCTV cameras, guarded access control, infirmary with first-aid care, 360° Virtual Campus Tour, and active Transport Safety, Disciplinary, Anti-Bullying, Cyber Safety, School Safety, POCSO, Child Protection and SDMP/SDMC committees.
 
 ## Primary Website Links
 - Homepage: https://ahws.edu.in/
-- Admissions (2026-27): https://ahws.edu.in/#/admission
-- Fee Structure: https://ahws.edu.in/#/fee-structure
-- About Us & Leadership: https://ahws.edu.in/#/about
-- SPROUT Curriculum: https://ahws.edu.in/#/curriculum
-- Beyond Curriculum (Sports & Arts): https://ahws.edu.in/#/beyond-curriculum
-- Infrastructure & Facilities: https://ahws.edu.in/#/infrastructure
-- Student Wellbeing & Guidance: https://ahws.edu.in/#/well-being
-- We Teach Life (Community & Service): https://ahws.edu.in/#/we-teach-life
-- CBSE Board Results & Toppers: https://ahws.edu.in/#/results
-- School Notice Board & Circulars: https://ahws.edu.in/#/notice-board
-- CBSE Mandatory Disclosure: https://ahws.edu.in/#/mandatory-disclosure
-- Contact & Campus Tour: https://ahws.edu.in/#/contact
-- Educational Blog: https://ahws.edu.in/#/blog
+- Admissions (2027–28): https://ahws.edu.in/admission
+- Fee Structure: https://ahws.edu.in/fee-structure
+- About Us & 360°Pro App: https://ahws.edu.in/about
+- SPROUT Curriculum & NCERT Textbooks: https://ahws.edu.in/curriculum
+- Beyond Curriculum (Sports & Arts): https://ahws.edu.in/beyond-curriculum
+- Infrastructure, Facilities & 360° Virtual Tour: https://ahws.edu.in/infrastructure
+- Student Well-being & Counselling: https://ahws.edu.in/well-being
+- We Teach Life (Educators & Values): https://ahws.edu.in/we-teach-life
+- CBSE Board Results & Toppers: https://ahws.edu.in/results
+- Gallery & Our Achievers: https://ahws.edu.in/gallery
+- Safety & Committees: https://ahws.edu.in/committees
+- CBSE Mandatory Disclosure: https://ahws.edu.in/mandatory-disclosure
+- Careers: https://ahws.edu.in/careers
+- Alumni: https://ahws.edu.in/alumni
+- FAQs: https://ahws.edu.in/faqs
+- TC Database: https://ahws.edu.in/tc-database
+- School Blogs: https://ahws.edu.in/blog
+- Contact & Campus Visit: https://ahws.edu.in/contact
